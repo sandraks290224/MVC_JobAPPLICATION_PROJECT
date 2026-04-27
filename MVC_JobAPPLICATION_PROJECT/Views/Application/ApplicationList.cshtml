@@ -1,0 +1,31 @@
+﻿@model IEnumerable<MVC_JobAPPLICATION_PROJECT.Models.Application>
+
+<h2>Application List</h2>
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Resume</th>
+        <th>Action</th>
+    </tr>
+    @foreach(var item in Model)
+            {
+                <<tr>
+    <td>@item.ApplicantName</td>
+    <td>@item.Email</td>
+    <td>@item.Phone</td>
+    <td>
+        <a href="~/Resume//@item.Resume">View Resume</a>
+    </td>
+    <td>
+        <a href="/Application/Edit/@item.ApplicationId">Edit</a>|
+        <a href="/Application/Delete/@item.ApplicationId">Delete</a>
+
+        @*<a href="/Edit/@item.ApplicationId">Edit</a>|
+        <a href="/Delete/@item.ApplicationId">Delete</a>*@
+    </td>
+    </tr>
+            }
+</table>
+

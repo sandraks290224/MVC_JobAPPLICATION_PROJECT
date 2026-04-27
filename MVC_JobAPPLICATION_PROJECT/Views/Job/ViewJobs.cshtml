@@ -1,0 +1,32 @@
+﻿@Model IEnumerable<jobportal.Models.JobDetails>
+    
+
+<h2>ViewJobs</h2>
+<table border="1">
+    <tr>
+        <th>Company</th>
+        <th>Role</th>
+        <th>Salary</th>
+        <th>Location</th>
+        <th>Description</th>
+        <th>Apply</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.CompanyName</td>
+            <td>@item.Role</td>
+            <td>@item.Salary</td>
+            <td>@item.Location</td>
+            <td>@item.Description</td>
+            <td>
+
+                <a href="/Application/Apply/@item.JobId">Apply</a>
+
+            </td>
+        </tr>
+     
+
+    }
+</table>
+

@@ -1,0 +1,13 @@
+﻿@model MVC_JobAPPLICATION_PROJECT.Models.Application
+<form method="post">
+    @Html.HiddenFor(m => m.ApplicationId)
+    @Html.HiddenFor(m => m.JobId)
+
+    Name:
+    @Html.TextBoxFor(m => m.ApplicantName)<br/>
+    Email:
+    @Html.TextBoxFor(m => m.Email)<br/>
+    Phone:
+    @Html.TextBoxFor(m =>m.Phone)<br/>
+    <input type="submit" value="Update" />
+</form>

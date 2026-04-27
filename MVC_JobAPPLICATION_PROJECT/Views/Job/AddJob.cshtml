@@ -1,0 +1,30 @@
+﻿@model MVC_JobAPPLICATION_PROJECT.Models.JobDetails
+@using (Html.BeginForm())
+{
+    <h2>Add Job</h2>
+    <div>
+        Company Name
+        @Html.TextBoxFor(m => m.CompanyName)
+    </div>
+    <div>
+        Role
+        @Html.TextBoxFor(m => m.Role)
+    </div>
+    <div>
+        Salary
+        @Html.TextBoxFor(m => m.Salary)
+    </div>
+    <div>
+        Location
+        @Html.TextBoxFor(m => m.Location)
+    </div>
+    <div>
+        Description
+        @Html.TextBoxFor(m => m.Description)
+    </div>
+    <br/>
+    <input type="submit" value="Add Job"/>
+
+}
+
+

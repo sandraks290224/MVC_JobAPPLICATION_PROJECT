@@ -1,0 +1,27 @@
+﻿@model MVC_JobAPPLICATION_PROJECT.Models.Application
+@using (Html.BeginForm("Apply", "Application", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    <input type="hidden" name="JobId" value="@ViewBag.JobId"/>
+    <h2>Apply Job</h2>
+    @Html.HiddenFor(m => m.JobId)
+    <div>
+        Name
+        @Html.TextBoxFor(m => m.ApplicantName)
+    </div>
+    <div>
+        Email
+        @Html.TextBoxFor(m => m.Email)
+    </div>
+    <div>
+        Phone
+        @Html.TextBoxFor(m => m.Phone)
+    </div>
+    <div>
+        Upload Resume
+        <input type="file" name="file"/>
+    </div>
+    <br/>
+    <input type="submit"value="Apply"/>
+}
+
+

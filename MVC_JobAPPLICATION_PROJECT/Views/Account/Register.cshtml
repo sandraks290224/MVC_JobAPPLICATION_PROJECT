@@ -1,0 +1,41 @@
+﻿@model MVC_JobAPPLICATION_PROJECT.Models.Register
+<form method="post">
+    <h2>Register</h2>
+    <div>
+        Name
+        @Html.TextBoxFor(m => m.Name)
+        @Html.ValidationMessageFor((m => m.Name))
+    </div>
+
+    <div>
+        Email
+        @Html.TextBoxFor(m => m.Email)
+        @Html.ValidationMessageFor((m => m.Email))
+
+    </div>
+    <div>
+        Phone
+        @Html.TextBoxFor(m => m.Phone)
+        @Html.ValidationMessageFor((m => m.Phone))
+
+    </div>
+    <div>
+        Address
+        @Html.TextBoxFor(m => m.Address)
+        @Html.ValidationMessageFor((m => m.Address))
+
+    </div>
+    <div>
+        UserType
+        @Html.DropDownListFor(m => m.UserType,
+       new SelectList(new[] { "Company", "Student" }))
+
+    </div>
+    <br />
+    <input type="submit" value="Register" />
+
+</form>
+}
+
+
+

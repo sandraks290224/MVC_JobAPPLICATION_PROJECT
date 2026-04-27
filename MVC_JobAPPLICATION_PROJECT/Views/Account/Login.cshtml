@@ -1,0 +1,21 @@
+﻿@model MVC_JobAPPLICATION_PROJECT.Models.Login
+@using (Html.BeginForm())
+{
+    <h2>Login</h2>
+    <div>
+        Username
+        @Html.TextBoxFor(m => m.Username)
+        @Html.ValidationMessageFor((m => m.Username))
+    </div>
+
+    <div>
+        Password
+        @Html.PasswordFor(m => m.Password)
+        @Html.ValidationMessageFor((m => m.Password))
+    </div>
+    <br/>
+    <input type="submit" value="Login"/>
+    <p>@ViewBag.msg</p>
+}
+
+
